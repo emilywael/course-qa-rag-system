@@ -1,0 +1,22 @@
+Course: Data Structures
+Lecture: Time and Space Complexity (Big O Notation)
+
+Big O notation describes how the runtime or memory usage of an algorithm grows as the input size (n) grows.
+
+Common complexity classes, from fastest to slowest:
+- O(1): Constant time. Example: accessing an array element by index.
+- O(log n): Logarithmic time. Example: binary search on a sorted array.
+- O(n): Linear time. Example: looping through all elements once.
+- O(n log n): Linearithmic time. Example: efficient sorting algorithms like merge sort or quicksort (average case).
+- O(n^2): Quadratic time. Example: nested loops, bubble sort.
+- O(2^n): Exponential time. Example: naive recursive Fibonacci.
+
+Space complexity measures how much extra memory an algorithm needs relative to input size.
+
+When choosing a data structure, always consider:
+1. What operations you need (insert, delete, search, access).
+2. How frequently each operation happens.
+3. The trade-off between time complexity and space complexity.
+
+For example, a Hash Table gives O(1) average lookup but uses more memory than an Array,
+while a Linked List gives O(1) insertion but O(n) access time.

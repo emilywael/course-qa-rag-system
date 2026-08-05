@@ -1,0 +1,11 @@
+topic,definition,use_case
+Array,"A fixed-size collection of elements stored in contiguous memory, accessed by index in O(1) time.",Storing a list of scores with fast random access
+Linked List,"A collection of nodes where each node points to the next, allowing O(1) insertion/deletion at known positions.",Implementing stacks, queues, or undo history
+Stack,"A LIFO (Last-In-First-Out) data structure supporting push and pop operations.",Function call management, undo operations, expression evaluation
+Queue,"A FIFO (First-In-First-Out) data structure supporting enqueue and dequeue operations.",Task scheduling, print job management, BFS traversal
+Hash Table,"A data structure that maps keys to values using a hash function for near O(1) average lookup.",Dictionaries, caching, database indexing
+Binary Tree,"A hierarchical structure where each node has at most two children (left and right).",Representing hierarchical data, expression trees
+Binary Search Tree,"A binary tree where left child < parent < right child, enabling O(log n) search.",Fast searching, sorted data storage
+Graph,"A set of nodes (vertices) connected by edges, used to represent networks and relationships.",Social networks, maps/navigation, dependency resolution
+Heap,"A complete binary tree used to efficiently find the min or max element in O(log n).",Priority queues, scheduling algorithms
+Trie,"A tree-like structure used to store strings efficiently for prefix-based search.",Autocomplete, spell checking

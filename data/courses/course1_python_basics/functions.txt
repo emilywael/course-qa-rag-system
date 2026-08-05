@@ -1,0 +1,31 @@
+Course: Python Basics
+Lecture 2: Functions and Control Flow
+
+A function in Python is defined using the 'def' keyword:
+
+def greet(name):
+    return f"Hello, {name}!"
+
+Functions can have default parameter values, *args, and **kwargs for flexible input handling.
+
+Control flow statements in Python:
+- if / elif / else: for conditional branching.
+- for loops: used to iterate over sequences (lists, strings, ranges).
+- while loops: repeat a block of code as long as a condition is True.
+- break: exits a loop early.
+- continue: skips to the next iteration of a loop.
+
+Example of a for loop:
+for i in range(5):
+    print(i)
+
+Exception handling uses try/except blocks:
+try:
+    result = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+Python also supports list comprehensions, a concise way to create lists:
+squares = [x**2 for x in range(10)]
+
+Understanding functions and control flow is essential before moving to object-oriented programming (OOP) in Python.

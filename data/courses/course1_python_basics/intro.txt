@@ -1,0 +1,29 @@
+Course: Python Basics
+Lecture 1: Introduction to Python
+
+Python is a high-level, interpreted programming language known for its readability and simplicity.
+It was created by Guido van Rossum and first released in 1991.
+
+Key features of Python:
+- Easy to read syntax, close to plain English.
+- Dynamically typed: you don't need to declare variable types.
+- Interpreted: code runs line by line without a separate compilation step.
+- Large standard library and huge ecosystem of third-party packages (pip).
+- Supports multiple paradigms: procedural, object-oriented, and functional programming.
+
+Variables in Python are created by simple assignment, for example:
+x = 5
+name = "Ahmed"
+is_active = True
+
+Python uses indentation (whitespace) to define code blocks instead of curly braces like C++ or Java.
+This makes the code visually clean but means indentation errors can break your program.
+
+Common data types in Python include:
+- int (integers)
+- float (decimal numbers)
+- str (text/strings)
+- bool (True/False)
+- list, tuple, dict, set (collections)
+
+Python is widely used in web development, data science, automation, AI/ML, and cybersecurity tooling.
